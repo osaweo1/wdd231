@@ -52,5 +52,25 @@
 "membership":1,
 "category":"Services",
 "level": "Gold"
+},
+{
+"name":"Delta mango Press",
+"address":"PTI Road, Delta City",
+"phone":"+234 807 555 6666",
+"website":"https://deltamango.com",
+"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWnfJWA0ViW-N02RrOGlpU5skbbfP3cCBrXg&s",
+"membership":1,
+"category":"Services",
+"level": "Gold"
+},
+{
+"name":"Santi Industries",
+"address":"Exodus area",
+"phone":"+234 803 555 7797",
+"website":"https://santiin.com",
+"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2kHXU_cLaWHpCh1W8x9MSJsN__flpTkG5kg&s",
+"membership":2,
+"category":"Agriculture",
+"level": "Silver"
 }
 ]
