@@ -5,6 +5,15 @@
     flex-direction:row;
     justify-content: center;
     }
+    nav ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+}
 
     nav ul li a{
         transition: .3s all ease-in-out;

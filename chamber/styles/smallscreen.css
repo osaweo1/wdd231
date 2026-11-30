@@ -61,6 +61,7 @@ nav.open{
 nav ul{
     list-style: none;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 10px;
@@ -412,7 +413,7 @@ form{
 form label{
     width: 100%;
     font-weight: bold;
-    padding: 50 0 0 50;
+    padding: 50px 0 0 50px;
     min-width: 100px;
     /* width: 200px; */
     display: flex;
@@ -490,7 +491,7 @@ label textarea{
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    transition: all .5 ease-in-out;
+    transition: all .5s ease-in-out;
     /* opacity: 1; */
 }
 
