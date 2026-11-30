@@ -260,20 +260,27 @@ footer .footer-date{
     position: relative;
 }
 .hero img{
+    
+    display: block;
     width: 100%;
+    height: 180px;
+    object-fit: cover;
 }
 .hero .hero-layout{
+   
     position: absolute;
-    top: 0;
-    /* left: 30%; */
+    inset: 0;
     display: flex;
     flex-direction: column;
-    align-items: center;
     justify-content: center;
-    width: 100%;
+    align-items: center;
+    padding: 5px;
+    text-align: center;
 }
 
+
 .hero .hero-layout a{
+   
     text-decoration: none;
     padding: 20px;
     color: #fff;
@@ -283,10 +290,16 @@ footer .footer-date{
     font-size: larger;
 
 }
+.hero .hero-layout h2 {
+    margin: 3px;
+    color: #ffffff;
+    font-size: 14px;
+}
 .hero .hero-layout p{
-    font-size: 35px;
-    text-align: center;
-    color: #fff;
+    
+    margin: 3px;
+    color: #ffffff;
+    font-size: 12px;
 }
 
 
