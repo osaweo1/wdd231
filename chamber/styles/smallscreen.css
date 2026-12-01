@@ -542,3 +542,108 @@ label textarea{
     padding: 30px;
 
 }
+/* discovery page */
+
+#visit-message {
+    background-color: #e8f1f8;
+    color: #172f46;
+    padding: 15px;
+    margin: 20px auto;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.discover-grid {
+    display: grid;
+    gap: 20px;
+    padding: 20px;
+}
+
+.discovery-card {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+}
+
+.discovery-card h2 {
+    color: #183b56;
+    margin-bottom: 12px;
+}
+
+.discovery-card figure {
+    margin: 0 0 12px;
+}
+
+.discovery-card figure img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.discovery-card address {
+    font-style: italic;
+    margin-bottom: 12px;
+    color: #444444;
+}
+
+.discovery-card p {
+    line-height: 1.6;
+}
+
+.discovery-card button {
+    background-color: #1B5E20;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 18px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.discovery-card button:hover {
+    background-color: #2E7D32;
+    color: #1B5E20;
+}
+
+discover-grid {
+    grid-template-columns: 1fr;
+
+    grid-template-areas:"one" "two" "three" "four" "five" "six" "seven" "eight";
+}
+
+.discover-card:nth-child(1) {
+    grid-area: one;
+}
+
+.discover-card:nth-child(2) {
+    grid-area: two;
+}
+
+.discover-card:nth-child(3) {
+    grid-area: three;
+}
+
+.discover-card:nth-child(4) {
+    grid-area: four;
+}
+
+.discover-card:nth-child(5) {
+    grid-area: five;
+}
+
+.discover-card:nth-child(6) {
+    grid-area: six;
+}
+
+.discover-card:nth-child(7) {
+    grid-area: seven;
+}
+
+.discover-card:nth-child(8) {
+    grid-area: eight;
+}
