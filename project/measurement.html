@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Osawe Osamudiamen">
+    <meta name="description" content="Welcome to Sanosa Tailleusus, your trusted destination for quality tailoring, elegant fashion, and exceptional craftsmanship. We specialize in creating beautifully designed outfits that reflect your personality, style, and confidence.">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta property="og:title" content="Sanosa Taillesus| Home page">
+    <meta property="og:description" content="Welcome to Sanosa Tailleusus, your trusted destination for quality tailoring, elegant fashion, and exceptional craftsmanship. We specialize in creating beautifully designed outfits that reflect your personality, style, and confidence.">
+    <meta property="og:image" content="">
+    <meta property="og:url" content="https://www.oredochamberofcomerce.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="./styles/largeScreen.css">
+    <link rel="stylesheet" href="./styles/smallscreen.css">
+    <link rel="stylesheet" href="./styles/meduimScreen.css">
+    <script src="./script/gallery.js" type="module" defer></script>
+    <script src="./script/service.js" type="module" defer></script>
+    <script src="./script/navigation.js" type="module" defer></script>
+
+    <title>Sanosa Telleusus | Home</title>
+</head>
+<body>
+    <header>
+        <div class="head-title"><h3>sanosatailleusus</h3></div>
+        <navbar class="nav-bar">
+            <div class="logo-container">
+                <h1>Sanosa</h1>
+                <p>Tailleusus</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="measurement.html">Measure & order</a></li>
+                <li><a href="">Price &amp; Booking</a></li>
+                <li><a href="">Blog &amp; FAQ</a></li>
+
+            </ul>
+            
+            <div class="contact-button">
+                <a href="#">Just A Click</a>
+            </div>
+            <div class="menu">
+                <img class="openMenu" src="./image/burger-bar.png" alt="open-menu">
+                <img class="closeMenu" src="./image/close.png" alt="close-menu">
+            </div>
+        </navbar>
+    </header>
+<section class="order-hero">
+    <p class="eyebrow">Bespoke Commission &amp; Sizing</p>
+    <h1>Submit Measurements &amp; Place Custom Order</h1>
+    <p>
+      Customize your style, fabric, and fit. Enter your measurements below or book an in-studio measurement session.
+    </p>
+  </section>
+
+  <main class="order-main">
+
+    
+    <form class="order-form-card" id="custom-order-form" novalidate>
+
+      
+      <div class="form-block">
+        <div class="block-header">
+          <h2 class="block-title">1. Style &amp; Fabric Selection</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="design-select">Select Design Style</label>
+            <select id="design-select" name="design" required>
+              <option value="corset-gown" data-price="54000" data-days="14">Bespoke Corset Gown (from ₦54,000)</option>
+              <option value="agbada-set" data-price="85000" data-days="21">Three-Piece Agbada Set (from ₦85,000)</option>
+              <option value="office-midi" data-price="42000" data-days="10">Sculpted Midi Suit Dress (from ₦42,000)</option>
+              <option value="silk-evening" data-price="68000" data-days="14">Draped Silk Evening Dress (from ₦68,000)</option>
+              <option value="custom-scratch" data-price="60000" data-days="18">Custom Design From Scratch (from ₦60,000)</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="fabric-select">Fabric Option</label>
+            <select id="fabric-select" name="fabric">
+              <option value="atelier-satin" data-addon="0">Atelier Duchess Satin (Included)</option>
+              <option value="silk-velvet" data-addon="12000">Luxury Silk Velvet (+₦12,000)</option>
+              <option value="french-lace" data-addon="18000">French Corded Lace (+₦18,000)</option>
+              <option value="aso-oke" data-addon="20000">Handwoven Aso-Oke (+₦20,000)</option>
+              <option value="client-fabric" data-addon="-5000">I Will Supply My Own Fabric (-₦5,000)</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="color-input">Preferred Color / Shade</label>
+            <input type="text" id="color-input" name="color" placeholder="e.g. Deep Burgundy, Champagne Gold" />
+          </div>
+
+          <div class="field-group">
+            <label for="event-date">Target Delivery / Event Date</label>
+            <input type="date" id="event-date" name="eventDate" required />
+            <span class="field-error" id="err-eventDate"></span>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="form-block">
+        <div class="block-header">
+          <h2 class="block-title">2. Body Measurements</h2>
+
+          <div class="unit-toggle" role="group" aria-label="Measurement Unit">
+            <button type="button" class="unit-btn active" data-unit="in">Inches (in)</button>
+            <button type="button" class="unit-btn" data-unit="cm">Centimeters (cm)</button>
+          </div>
+        </div>
+
+        <div class="mode-options">
+          <label class="mode-pill">
+            <input type="radio" name="measureMode" value="online" checked />
+            <span>Submit Online Measurements</span>
+          </label>
+          <label class="mode-pill">
+            <input type="radio" name="measureMode" value="studio" />
+            <span>Measure Me at Studio Fitting</span>
+          </label>
+        </div>
+
+        <div id="measurements-fields" class="grid-3">
+          <div class="field-group">
+            <label for="m-bust">
+              <span>Bust / Chest (<span class="unit-label">in</span>)</span>
+              <button type="button" class="tip-btn" data-tip="bust">How to?</button>
+            </label>
+            <input type="number" step="0.1" id="m-bust" name="bust" placeholder="36" required />
+            <span class="field-error" id="err-bust"></span>
+          </div>
+
+          <div class="field-group">
+            <label for="m-waist">
+              <span>Natural Waist (<span class="unit-label">in</span>)</span>
+              <button type="button" class="tip-btn" data-tip="waist">How to?</button>
+            </label>
+            <input type="number" step="0.1" id="m-waist" name="waist" placeholder="28" required />
+            <span class="field-error" id="err-waist"></span>
+          </div>
+
+          <div class="field-group">
+            <label for="m-hips">
+              <span>Full Hips (<span class="unit-label">in</span>)</span>
+              <button type="button" class="tip-btn" data-tip="hips">How to?</button>
+            </label>
+            <input type="number" step="0.1" id="m-hips" name="hips" placeholder="40" required />
+            <span class="field-error" id="err-hips"></span>
+          </div>
+
+          <div class="field-group">
+            <label for="m-shoulder">
+              <span>Shoulder Width (<span class="unit-label">in</span>)</span>
+              <button type="button" class="tip-btn" data-tip="shoulder">How to?</button>
+            </label>
+            <input type="number" step="0.1" id="m-shoulder" name="shoulder" placeholder="15.5" required />
+            <span class="field-error" id="err-shoulder"></span>
+          </div>
+
+          <div class="field-group">
+            <label for="m-sleeve">
+              <span>Sleeve Length (<span class="unit-label">in</span>)</span>
+              <button type="button" class="tip-btn" data-tip="sleeve">How to?</button>
+            </label>
+            <input type="number" step="0.1" id="m-sleeve" name="sleeve" placeholder="23" />
+          </div>
+
+          <div class="field-group">
+            <label for="m-length">
+              <span>Full Length (<span class="unit-label">in</span>)</span>
+              <button type="button" class="tip-btn" data-tip="length">How to?</button>
+            </label>
+            <input type="number" step="0.1" id="m-length" name="length" placeholder="58" required />
+            <span class="field-error" id="err-length"></span>
+          </div>
+        </div>
+
+        <div id="studio-note" class="hidden" style="background: var(--white); padding: 14px; border-radius: 8px; border: 1px solid rgba(196,154,69,0.5); font-size: 0.9rem;">
+          No tape measure needed right now. After submitting your order request, we will confirm your private studio fitting appointment.
+        </div>
+      </div>
+
+     
+      <div class="form-block">
+        <div class="block-header">
+          <h2 class="block-title">3. Client &amp; Delivery Details</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="client-name">Full Name</label>
+            <input type="text" id="client-name" name="clientName" placeholder="e.g. Amaka Nwosu" required />
+            <span class="field-error" id="err-clientName"></span>
+          </div>
+
+          <div class="field-group">
+            <label for="client-phone">Phone / WhatsApp Number</label>
+            <input type="tel" id="client-phone" name="clientPhone" placeholder="+234 800 000 0000" required />
+            <span class="field-error" id="err-clientPhone"></span>
+          </div>
+
+          <div class="field-group">
+            <label for="client-email">Email Address</label>
+            <input type="email" id="client-email" name="clientEmail" placeholder="you@example.com" required />
+            <span class="field-error" id="err-clientEmail"></span>
+          </div>
+
+          <div class="field-group">
+            <label for="delivery-city">City / Delivery Location</label>
+            <input type="text" id="delivery-city" name="city" placeholder="e.g. Lagos, Benin City, Abuja" required />
+            <span class="field-error" id="err-city"></span>
+          </div>
+
+          <div class="field-group full-width">
+            <label for="style-notes">Design Adjustments or Reference Notes</label>
+            <textarea id="style-notes" name="notes" rows="3" placeholder="Mention neckline preference, corset lacing, slit height, or link to an inspiration photo..."></textarea>
+          </div>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Custom Order &rarr;</button>
+    </form>
+
+   
+    <aside class="order-sidebar">
+      <div class="summary-card">
+        <h2>Order Estimate</h2>
+        <div class="summary-row">
+          <span>Selected Style</span>
+          <strong id="sum-style">Bespoke Corset Gown</strong>
+        </div>
+        <div class="summary-row">
+          <span>Base Tailoring</span>
+          <span id="sum-base">₦54,000</span>
+        </div>
+        <div class="summary-row">
+          <span>Fabric Adjustment</span>
+          <span id="sum-fabric">₦0</span>
+        </div>
+        <div class="summary-row">
+          <span>Est. Crafting Time</span>
+          <span id="sum-days">14 Days</span>
+        </div>
+        <div class="summary-row total">
+          <span>Estimated Total</span>
+          <span id="sum-total">₦54,000</span>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <h3>Measurement Guide</h3>
+        <p class="guide-tip-text" id="guide-dynamic-tip">
+          Click <strong>"How to?"</strong> beside any measurement field for exact tape placement instructions.
+        </p>
+        <ul class="guide-list">
+          <li>Keep the measuring tape snug and level, never tight.</li>
+          <li>Measure over well-fitting undergarments.</li>
+          <li>Stand naturally with shoulders relaxed.</li>
+        </ul>
+      </div>
+    </aside>
+
+  </main>
+
+ 
+  <div class="modal-backdrop hidden" id="order-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <p class="eyebrow">Commission Received</p>
+      <h2 id="modal-title">Thank You, <span id="modal-client-name">Client</span>!</h2>
+      <p>Your bespoke tailoring request has been logged.</p>
+      <div class="modal-ref" id="modal-ref-code">REF: ST-0000</div>
+      <div class="modal-details" id="modal-summary-text"></div>
+      <button type="button" class="submit-btn" id="close-modal-btn">Done</button>
+    </div>
+  </div>
+
+<footer class="site-footer">
+    <div class="footer-main">
+
+      
+      <div class="footer-brand-col">
+        <h2 class="footer-brand-title">Sanosa Tailleuse</h2>
+        <p class="footer-tagline">Delivering the Best Since 2021</p>
+        <p class="footer-about">
+          Bespoke tailoring, structured corset gowns, and custom traditional ensembles crafted to your exact measurements with private studio fittings and worldwide delivery.
+        </p>
+
+        <div class="footer-socials" aria-label="Social Media">
+          <a href="#instagram" class="social-link">Instagram</a>
+          <a href="#whatsapp" class="social-link">WhatsApp</a>
+          <a href="#pinterest" class="social-link">Pinterest</a>
+        </div>
+      </div>
+
+   
+      <div>
+        <h3 class="footer-heading">Explore</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Tailoring Services</a></li>
+          <li><a href="#gallery">Style Gallery</a></li>
+          <li><a href="#measure-order">Measure &amp; Order</a></li>
+          <li><a href="#prices-booking">Prices &amp; Booking</a></li>
+          <li><a href="#blog-faq">Blog &amp; FAQ</a></li>
+        </ul>
+      </div>
+
+     
+      <div>
+        <h3 class="footer-heading">Atelier &amp; Fittings</h3>
+        <ul class="footer-contact-list">
+          <li>
+            <strong>Studio Hours</strong>
+            Mon – Sat: 9:00 AM – 6:00 PM
+          </li>
+          <li>
+            <strong>Private Fittings</strong>
+            By appointment only &bull; <a href="#book-fitting">Book a Fitting &rarr;</a>
+          </li>
+          <li>
+            <strong>Inquiries &amp; Orders</strong>
+            <a href="mailto:hello@sanosatailleuse.com">hello@sanosatailleuse.com</a>
+          </li>
+          <li>
+            <strong>Custom Orders</strong>
+            Online measurement guide &amp; nationwide/international shipping available.
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+  
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <p>&copy; 2026 Sanosa Tailleuse. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#privacy">Privacy Policy</a>
+          <a href="#terms">Terms of Service</a>
+          <a href="#measurement-policy">Alteration &amp; Fit Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+    
+</body>
+</html>

@@ -1,0 +1,104 @@
+:root{
+    --burgundy: #550808;
+    --gold: #C49A45;
+    --cream: #F8F1E7;
+    --charcoal: #292421;
+    --white: #FFFFFF;
+    
+}
+@media screen and (max-width: 480px) {
+    .openMenu {
+        display: block;
+        width: 28px;
+            height: 28px;
+            filter: invert(1);
+            cursor: pointer;
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 1001;
+        }
+    .closeMenu {
+        display: none;
+        width: 28px;
+        height: 28px;
+        filter: invert(1);
+            cursor: pointer;
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 1001;
+        }
+
+    header .nav-bar {
+        flex-direction: row;
+        position: relative;
+        justify-content: center;
+        align-items: center;
+        padding: 25px 15px;
+    }
+
+    header .nav-menu {
+        display: none;
+        position: absolute;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--burgundy);
+        padding: 25px;
+        z-index: 1000;
+    }
+
+    /* Show menu when active */
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu a {
+        font-size: 14px;
+    }
+    body.menu-open .openMenu {
+        display: none;
+    }
+
+    body.menu-open .closeMenu {
+        display: block;
+    }
+
+    .contact-button {
+        display: none;
+    }
+     header .nav-bar .nav-menu {
+        display: none !important;
+    }
+
+    header .nav-bar .nav-menu.active {
+        display: flex !important;
+    }
+    .grid-2,
+    .grid-3,
+    .mode-options {
+        grid-template-columns: 1fr;
+    }
+
+    .order-form-card {
+        padding: 24px 20px;
+    }
+
+    .order-hero h1 {
+        font-size: 1.85rem;
+    }
+    .wardrobe-grid,
+    .highlights-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .consultation-box {
+        padding: 28px 22px;
+    }
+}

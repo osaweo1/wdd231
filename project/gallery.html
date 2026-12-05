@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Osawe Osamudiamen">
+    <meta name="description" content="Welcome to Sanosa Tailleusus, your trusted destination for quality tailoring, elegant fashion, and exceptional craftsmanship. We specialize in creating beautifully designed outfits that reflect your personality, style, and confidence.">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta property="og:title" content="Sanosa Taillesus| Home page">
+    <meta property="og:description" content="Welcome to Sanosa Tailleusus, your trusted destination for quality tailoring, elegant fashion, and exceptional craftsmanship. We specialize in creating beautifully designed outfits that reflect your personality, style, and confidence.">
+    <meta property="og:image" content="">
+    <meta property="og:url" content="https://www.oredochamberofcomerce.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="./styles/largeScreen.css">
+    <link rel="stylesheet" href="./styles/smallscreen.css">
+    <link rel="stylesheet" href="./styles/meduimScreen.css">
+    <script src="./script/gallery.js" type="module" defer></script>
+    <script src="./script/service.js" type="module" defer></script>
+    <script src="./script/navigation.js" type="module" defer></script>
+
+    <title>Sanosa Telleusus | Home</title>
+</head>
+<body>
+    <header>
+        <div class="head-title"><h3>sanosatailleusus</h3></div>
+        <navbar class="nav-bar">
+            <div class="logo-container">
+                <h1>Sanosa</h1>
+                <p>Tailleusus</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="measurement.html">Measure & order</a></li>
+                <li><a href="">Price &amp; Booking</a></li>
+                <li><a href="">Blog &amp; FAQ</a></li>
+
+            </ul>
+            
+            <div class="contact-button">
+                <a href="#">Just A Click</a>
+            </div>
+            <div class="menu">
+                <img class="openMenu" src="./image/burger-bar.png" alt="open-menu">
+                <img class="closeMenu" src="./image/close.png" alt="close-menu">
+            </div>
+        </navbar>
+    </header>
+
+
+<section class="gallery-hero">
+    <p class="eyebrow">Signature Collection</p>
+    <h1>Bespoke Style Gallery</h1>
+    <p>
+      Explore curated silhouettes crafted for custom fabrics, exact measurements, and private or remote fittings.
+    </p>
+  </section>
+
+  <main class="gallery-main">
+    <div class="gallery-toolbar">
+      <div class="filter-pills" id="category-filters" role="group" aria-label="Filter designs by category">
+        <button type="button" class="filter-btn active" data-category="All">All</button>
+        <button type="button" class="filter-btn" data-category="Corset Gowns">Corset Gowns</button>
+        <button type="button" class="filter-btn" data-category="Evening Wear">Evening Wear</button>
+        <button type="button" class="filter-btn" data-category="Bridal & Traditional">Bridal &amp; Traditional</button>
+        <button type="button" class="filter-btn" data-category="Office & Everyday">Office &amp; Everyday</button>
+      </div>
+
+      <select id="sort-select" class="sort-select" aria-label="Sort designs">
+        <option value="featured">Sort: Featured</option>
+        <option value="price-low">Price: Low to High</option>
+        <option value="price-high">Price: High to Low</option>
+      </select>
+    </div>
+
+    <div class="designs-grid"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+
+      <!-- Column 1: Brand Info -->
+      <div class="footer-brand-col">
+        <h2 class="footer-brand-title">Sanosa Tailleuse</h2>
+        <p class="footer-tagline">Delivering the Best Since 2021</p>
+        <p class="footer-about">
+          Bespoke tailoring, structured corset gowns, and custom traditional ensembles crafted to your exact measurements with private studio fittings and worldwide delivery.
+        </p>
+
+        <div class="footer-socials" aria-label="Social Media">
+          <a href="#instagram" class="social-link">Instagram</a>
+          <a href="#whatsapp" class="social-link">WhatsApp</a>
+          <a href="#pinterest" class="social-link">Pinterest</a>
+        </div>
+      </div>
+
+     
+      <div>
+        <h3 class="footer-heading">Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Tailoring Services</a></li>
+          <li><a href="gallery.html">Style Gallery</a></li>
+          <li><a href="measurement.html">Measure &amp; Order</a></li>
+          <li><a href="#">Prices &amp; Booking</a></li>
+          <li><a href="#">Blog &amp; FAQ</a></li>
+        </ul>
+      </div>
+
+      
+      <div>
+        <h3 class="footer-heading">Atelier &amp; Fittings</h3>
+        <ul class="footer-contact-list">
+          <li>
+            <strong>Studio Hours</strong>
+            Mon – Sat: 9:00 AM – 6:00 PM
+          </li>
+          <li>
+            <strong>Private Fittings</strong>
+            By appointment only &bull; <a href="measurement.html">Book a Fitting &rarr;</a>
+          </li>
+          <li>
+            <strong>Inquiries &amp; Orders</strong>
+            <a href="#">hello@sanosatailleuse.com</a>
+          </li>
+          <li>
+            <strong>Custom Orders</strong>
+            Online measurement guide &amp; nationwide/international shipping available.
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <p>&copy; 2026 Sanosa Tailleuse. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#privacy">Privacy Policy</a>
+          <a href="#terms">Terms of Service</a>
+          <a href="#measurement-policy">Alteration &amp; Fit Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+    
+</body>
+</html>

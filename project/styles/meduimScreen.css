@@ -1,0 +1,204 @@
+@media screen and (max-width: 767px) {
+
+    /* Global */
+    body {
+        overflow-x: hidden;
+    }
+
+    /* Header and navigation */
+    header {
+        gap: 10px;
+    }
+
+    header .nav-bar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 15px;
+    }
+
+    .head-title {
+        padding-top: 10px;
+    }
+
+    .nav-bar ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-bar ul a {
+        font-size: 13px;
+    }
+
+    .contact-button {
+        padding: 12px 20px;
+    }
+
+    /* Hero section */
+    .hero-section {
+        padding: 35px 20px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .hero-left {
+        align-items: center;
+    }
+
+    .hero-badge {
+        margin-bottom: 30px;
+        padding: 10px 25px;
+        font-size: 15px;
+    }
+
+    .hero-description {
+        font-size: 21px;
+        text-align: center;
+    }
+
+    .hero-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .button {
+        padding: 13px 18px;
+        font-size: 13px;
+    }
+
+    .hero-right {
+        width: 100%;
+    }
+
+    .hero-image-placeholder {
+        max-width: 280px;
+    }
+
+    /* Featured section */
+    .featured-section {
+        padding: 40px 18px;
+    }
+
+    .featured-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .designs-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .gallery-card {
+        padding: 18px;
+    }
+
+    .card-image-box {
+        aspect-ratio: 1 / 1;
+    }
+
+    /* Services */
+    .services-section {
+        padding: 45px 18px;
+    }
+
+    .services-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 25px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .service-card {
+        min-height: 220px;
+        padding: 24px 20px;
+    }
+
+    .service-card-title {
+        font-size: 19px;
+    }
+
+    /* Reviews */
+    .reviews-section {
+        padding: 45px 18px;
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .review-card {
+        padding: 23px 20px;
+    }
+
+    /* Newsletter */
+    .newsletter-section {
+        padding: 45px 18px;
+    }
+
+    .newsletter-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .newsletter-title {
+        font-size: 1.7rem;
+    }
+
+    .newsletter-form-wrapper {
+        padding: 20px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-btn {
+        width: 100%;
+    }
+
+    /* Footer */
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 45px 20px;
+    }
+
+    .footer-bottom-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-legal {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .order-main {
+        grid-template-columns: 1fr;
+    }
+
+    .order-sidebar {
+        position: static;
+    }
+
+    .about-hero-grid,
+    .story-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero h1 {
+        font-size: 2.1rem;
+    }
+
+}
